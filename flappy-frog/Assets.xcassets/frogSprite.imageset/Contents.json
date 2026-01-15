@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "frogSprite.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
